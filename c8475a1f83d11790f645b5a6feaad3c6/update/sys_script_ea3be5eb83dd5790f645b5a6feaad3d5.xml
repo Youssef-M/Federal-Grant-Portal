@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script">
+    <sys_script action="INSERT_OR_UPDATE">
+        <abort_action>false</abort_action>
+        <access>package_private</access>
+        <action_delete>false</action_delete>
+        <action_insert>true</action_insert>
+        <action_query>false</action_query>
+        <action_update>true</action_update>
+        <active>true</active>
+        <add_message>false</add_message>
+        <advanced>true</advanced>
+        <change_fields>false</change_fields>
+        <client_callable>false</client_callable>
+        <collection>x_1904325_federa_0_grant_application</collection>
+        <condition/>
+        <description/>
+        <execute_function>false</execute_function>
+        <filter_condition/>
+        <is_rest>false</is_rest>
+        <message/>
+        <name>Enforce Decision Reason &amp; Due Date</name>
+        <order>100</order>
+        <priority>100</priority>
+        <rest_method/>
+        <rest_method_text/>
+        <rest_service/>
+        <rest_service_text/>
+        <rest_variables/>
+        <role_conditions/>
+        <script><![CDATA[(function executeRule(current, previous /*null when async*/ ) {
+
+    var st = current.getValue('status');
+    if ((st == 'approved' || st == 'rejected') && current.decision_reason.nil()) {
+        gs.addErrorMessage('Decision reason is required when approving or rejecting a grant.');
+        current.setAbortAction(true);
+    }
+    if (current.status.changes() && (st == 'officer_review' || st == 'manager_approval')) {
+        var due = new GlideDateTime();
+        due.addDaysLocalTime(5);
+        current.setValue('review_due_date', due.getValue());
+    }
+
+
+})(current, previous);]]></script>
+        <sys_class_name>sys_script</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-27 17:30:23</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>ea3be5eb83dd5790f645b5a6feaad3d5</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>Enforce Decision Reason &amp; Due Date</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Federal Grant Portal " source="x_1904325_federa_0">c8475a1f83d11790f645b5a6feaad3c6</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Federal Grant Portal ">c8475a1f83d11790f645b5a6feaad3c6</sys_scope>
+        <sys_update_name>sys_script_ea3be5eb83dd5790f645b5a6feaad3d5</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-27 17:43:25</sys_updated_on>
+        <template/>
+        <when>before</when>
+    </sys_script>
+    <sys_translated_text action="delete_multiple" query="documentkey=ea3be5eb83dd5790f645b5a6feaad3d5"/>
+</record_update>
