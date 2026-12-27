@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="decision_reason" label="Decision reason" language="en" table="x_1904325_federa_0_grant_application">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>decision_reason</element>
+            <help/>
+            <hint/>
+            <label>Decision reason</label>
+            <language>en</language>
+            <name>x_1904325_federa_0_grant_application</name>
+            <plural>Decision reasons</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-27 02:18:34</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Decision reason</sys_name>
+            <sys_package display_value="Federal Grant Portal " source="x_1904325_federa_0">c8475a1f83d11790f645b5a6feaad3c6</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Federal Grant Portal ">c8475a1f83d11790f645b5a6feaad3c6</sys_scope>
+            <sys_update_name>sys_documentation_x_1904325_federa_0_grant_application_decision_reason_en</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-27 02:18:34</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>
