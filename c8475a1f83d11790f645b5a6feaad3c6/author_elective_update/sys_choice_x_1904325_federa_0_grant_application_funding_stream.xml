@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_choice action="INSERT_OR_UPDATE" field="funding_stream" table="x_1904325_federa_0_grant_application" version="3">
+        <sys_choice_set action="INSERT_OR_UPDATE">
+            <element>funding_stream</element>
+            <name>x_1904325_federa_0_grant_application</name>
+            <sys_class_name>sys_choice_set</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-27 02:10:01</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>funding_stream</sys_name>
+            <sys_package display_value="Federal Grant Portal " source="x_1904325_federa_0">c8475a1f83d11790f645b5a6feaad3c6</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Federal Grant Portal ">c8475a1f83d11790f645b5a6feaad3c6</sys_scope>
+            <sys_update_name>sys_choice_x_1904325_federa_0_grant_application_funding_stream</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-27 02:10:01</sys_updated_on>
+        </sys_choice_set>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>funding_stream</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>One-Time Grant</label>
+            <language>en</language>
+            <name>x_1904325_federa_0_grant_application</name>
+            <sequence>100</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-27 02:10:01</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>2</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-27 02:11:27</sys_updated_on>
+            <value>one_time</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>funding_stream</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Ongoing Contribution</label>
+            <language>en</language>
+            <name>x_1904325_federa_0_grant_application</name>
+            <sequence>200</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-27 02:10:13</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>2</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-27 02:11:32</sys_updated_on>
+            <value>ongoing</value>
+        </sys_choice>
+    </sys_choice>
+</record_update>

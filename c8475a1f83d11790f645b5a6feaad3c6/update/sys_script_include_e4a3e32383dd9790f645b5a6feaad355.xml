@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>package_private</access>
+        <active>true</active>
+        <api_name>x_1904325_federa_0.GrantRiskUtil</api_name>
+        <caller_access/>
+        <client_callable>true</client_callable>
+        <description/>
+        <mobile_callable>false</mobile_callable>
+        <name>GrantRiskUtil</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[var GrantRiskUtil = Class.create();
+GrantRiskUtil.prototype = Object.extendsObject(global.AbstractAjaxProcessor, {
+    getRiskTier: function() {
+        var raw = String(this.getParameter('sysparm_amount') || '0');
+        var amount = parseFloat(raw.replace(/[^0-9.-]+/g, '')) || 0;
+        if (amount > 50000)
+            return 'High';
+        if (amount >= 10000)
+            return 'Medium';
+        return 'Low';
+    },
+
+    type: 'GrantRiskUtil'
+});]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-28 02:25:16</sys_created_on>
+        <sys_id>e4a3e32383dd9790f645b5a6feaad355</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>GrantRiskUtil</sys_name>
+        <sys_package display_value="Federal Grant Portal " source="x_1904325_federa_0">c8475a1f83d11790f645b5a6feaad3c6</sys_package>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="Federal Grant Portal ">c8475a1f83d11790f645b5a6feaad3c6</sys_scope>
+        <sys_update_name>sys_script_include_e4a3e32383dd9790f645b5a6feaad355</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-28 02:50:10</sys_updated_on>
+    </sys_script_include>
+</record_update>
